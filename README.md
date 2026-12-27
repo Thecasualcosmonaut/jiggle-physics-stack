@@ -29,6 +29,7 @@ README.md                    ← you are here
 05_HANDOFF_CHECKLIST.md      ← acceptance criteria + open questions for the next dev
 07_THREEJS_BLENDER.md        ← free-only three.js runtime + Blender authoring track
 08_MOTION_POSING.md          ← SOTA motion generation / mocap / posing research + tools
+09_VRM_AND_ENGINES.md        ← what VRM is + engine choice for waifu/gacha characters
 06_LICENSES.md               ← license table
 MANIFEST.txt                 ← pinned commits of vendor snapshots
 vendor/                      ← source snapshots
