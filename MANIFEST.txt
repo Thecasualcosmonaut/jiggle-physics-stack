@@ -1,0 +1,21 @@
+# Pinned source snapshots — generated 2026-12-27
+
+repo                           commit        commit_date   license        path
+pafuhana1213/KawaiiPhysics     7583612       2026-12-26    MIT            vendor/KawaiiPhysics
+wjsekrud/MallangPhysics        2e1fd7f       2026-11-14    MIT            vendor/MallangPhysics
+SPARK-inc/SPCRJointDynamics    7ebe63e       2023-10-19    MIT            vendor/SPCRJointDynamics
+naelstrof/UnityJigglePhysics   859d303       2026-12-05    MIT            vendor/UnityJigglePhysics
+xloveee/jiggle-physics         cfd5e60       2026-09-07    BSD-3-Clause   vendor/jiggle-physics
+
+Notes:
+- Snapshots are `git clone --depth 1` of the commits above. Large media/example folders were
+  trimmed from the zipped packet to keep it small; the on-disk vendor/ copies are complete.
+- KawaiiPhysics: source at vendor/KawaiiPhysics/Plugins/KawaiiPhysics, Source/.
+- MallangPhysics: UE plugin at Unreal/SoftbodySystem; Unity beta at Unity/com.wjsekrud.mallangphysics.
+- SPCR: Unity package at unity/Packages/SPCRJointDynamics.
+- UnityJigglePhysics: package root at Packages/com.gator-dragon-games.jigglephysics (UPM branch also available upstream).
+- jiggle-physics: single-file reference at jiggle-physics.js + weightmap/demo files.
+
+Zip-specific trimming (packet is <10 MB for chat delivery): the zip omits SPCR's example project
+(Assets/SPCRJointDynamics_Example), MallangPhysics' Unity beta package and .github/media, KawaiiPhysics
+Tools/Verification, and all media folders listed above. The full vendor/ tree on disk is complete.

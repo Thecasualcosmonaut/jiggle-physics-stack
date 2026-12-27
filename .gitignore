@@ -1,0 +1,12 @@
+# Heavy media / example content trimmed from the repo (see MANIFEST.txt)
+vendor/KawaiiPhysics/Content/
+vendor/KawaiiPhysics/Logo/
+vendor/MallangPhysics/docs/
+vendor/MallangPhysics/.github/
+vendor/SPCRJointDynamics/image/
+vendor/SPCRJointDynamics/unity/Assets/
+vendor/UnityJigglePhysics/Assets/
+vendor/UnityJigglePhysics/ProjectSettings/
+vendor/jiggle-physics/asset/
+*.zip
+*.meta
