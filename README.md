@@ -27,6 +27,7 @@ README.md                    ← you are here
 03_INTEGRATION_UNITY.md      ← step-by-step for the Unity track
 04_INTEGRATION_UNREAL.md     ← step-by-step for the Unreal track
 05_HANDOFF_CHECKLIST.md      ← acceptance criteria + open questions for the next dev
+07_THREEJS_BLENDER.md        ← free-only three.js runtime + Blender authoring track
 06_LICENSES.md               ← license table
 MANIFEST.txt                 ← pinned commits of vendor snapshots
 vendor/                      ← source snapshots
